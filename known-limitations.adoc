@@ -19,3 +19,10 @@ Bekannte Einschränkungen kennzeichnen Plattformen, Geräte oder Funktionen, die
 == Erforderliche Bedienerberechtigungen
 
 NetApp Workload Factory für EDA benötigt Bedienerberechtigungen, um ordnungsgemäß zu funktionieren.
+
+
+
+[[latency-breakdown-for-dp-volumes]]
+== Latenzaufschlüsselung für DP Volumes
+
+Die Komponentenaufschlüsselung in der grundlegenden Latenzanalyse ist für Datensicherungs-Volumes (DP) nicht verfügbar.

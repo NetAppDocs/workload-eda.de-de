@@ -65,7 +65,7 @@ Ein Latenzereignis in der Spalte *Schweregrad* öffnet das Analysefenster für d
 
 Die Verfügbarkeit der KI-Analyse hängt von Ihren Kontoeinstellungen ab. Wenn die von NetApp verwaltete KI aktiviert ist, kann die KI-Analyse ohne Einrichtung von Bedrock durchgeführt werden. Die KI-Analyse ist nicht verfügbar, wenn das monatliche Kreditlimit erreicht ist oder Ihr Administrator die KI-Funktionen deaktiviert.
 
-* *Basis*: Zeigt die Ergebnisse einer automatischen Analyse an. Bei Verknüpfung mit dem Dateisystem wird eine Aufschlüsselung der Komponenten angezeigt und die Komponente, die die Verzögerung verursacht, identifiziert. Besteht keine Verknüpfung, erfolgt eine Aufforderung, eine hinzuzufügen. Ein interaktives Latenzdiagramm der CloudWatch-Metriken für das betroffene Volume wird angezeigt. Es werden entweder Lese- oder Schreibmetriken angezeigt, abhängig davon, welcher Alarm das Ereignis ausgelöst hat. Verschiedene Zeiträume können ausgewählt und ein Filter verwendet werden, um alle, Lese-, Schreib- oder Metadatenoperationen anzuzeigen.
+* *Basic*: Zeigt die Ergebnisse einer automatischen Analyse an. Wenn eine Verknüpfung mit dem Dateisystem besteht, wird eine Aufschlüsselung der Komponenten angezeigt und es wird gezeigt, welche Komponente die Verzögerung verursacht. Wenn keine Verknüpfung besteht, werden Sie aufgefordert, eine hinzuzufügen. Für Data Protection (DP) Volumes ist die Komponentenaufschlüsselung nicht verfügbar. Ein interaktives Latenzdiagramm der CloudWatch Metriken für das betroffene Volume wird angezeigt. Es zeigt je nach Alarm, der das Ereignis ausgelöst hat, entweder Lese- oder Schreibmetriken an. Sie können verschiedene Zeitbereiche auswählen und einen Filter verwenden, um All, Read, Write oder Metadata Operationen anzuzeigen.
 * *KI-Analyse*: Zeigt eine tiefergehende Untersuchung zur Ermittlung der spezifischen Ursache und potenzieller Abhilfemaßnahmen.
 * *Detaillierte Latenzanalyse*: Zeigt interaktive Diagramme der CloudWatch-Metriken für das betroffene Volume. Diese Diagramme zeigen Latenz, IOPS und Durchsatz im Zeitverlauf. Es werden entweder Lese- oder Schreibmetriken angezeigt, abhängig davon, welcher Alarm das Ereignis ausgelöst hat. Verschiedene Zeiträume und ein Filter ermöglichen die Anzeige von Alle, Lese-, Schreib- oder Metadatenoperationen.
 
@@ -85,7 +85,7 @@ Detaillierte Anweisungen zur Verwendung der Diagramme sind unter link:task-analy
 Die Ergebnisse einschließlich folgender Punkte werden angezeigt:
 
 +
-** Mögliche Ursachenerklärung
+** Mögliche Erklärung der Grundursache, bei der FlexCache, Ursachen im Zusammenhang mit Kapazitätspools und Dateisystemen, Durchsatz- und IOPS-Grenzwerte, hohe SSD-Auslastung, Schreibsättigung und andere Volumes, die dieselben Ressourcen nutzen, geprüft werden.
 ** Liste der betroffenen EC2-Clients
 ** Empfohlene Abhilfemaßnahmen
 
@@ -94,6 +94,22 @@ Die Ergebnisse einschließlich folgender Punkte werden angezeigt:
 . Zum Aktualisieren der Ergebnisse kann *Analyse erneut ausführen* ausgewählt werden. Dadurch wird eine neue Analyse für das Volume gestartet, und der Bereich wird nach Abschluss der Analyse aktualisiert.
 . Die empfohlenen Schritte zur Behebung des Latenzproblems beachten.
 . Nachdem Sie die Änderungen vorgenommen haben, in der Tabelle der Latenzereignisse lässt sich überprüfen, ob das Problem behoben ist.
+
+
+
+
+[[track-volumes-for-automatic-analysis]]
+== Volumes zur automatischen Analyse verfolgen
+
+Überwachte Volumes werden automatisch per KI analysiert, wenn ein Latenzereignis erkannt wird, sodass die Ursache ohne Starten einer Analyse überprüft werden kann.
+
+* Zum Nachverfolgen von Volumes können Sie ein oder mehrere Volumes auswählen und als nachverfolgt markieren. Zum Beenden der Nachverfolgung können Sie die Auswahl aufheben.
+* Bei nachverfolgten Volumes wird neben dem Indikator „KI-analysiert“ ein Indikator für die Nachverfolgung angezeigt. Die Tabelle lässt sich so filtern, dass nur nachverfolgte Volumes angezeigt werden.
+* Die Analyseergebnisse, einschließlich manueller Analysen, werden 72 Stunden lang gespeichert. Automatische Analyseergebnisse zeigen einen Zeitstempel an und erscheinen im Abschnitt *AI analysis* des rechten Bedienfelds sowie auf der Detailanalyseseite.
+* Die automatische Analyse läuft nur dann erneut, wenn ein neues Latenzereignis auftritt oder seit der letzten Analyse 24 Stunden vergangen sind.
+* Wenn Sie eine Analyse manuell durchführen, ersetzt dies die aktuellen Ergebnisse.
+* Erfasste Volumes sind nach 30 Tagen automatisch nicht mehr ausgewählt.
+* Die Benachrichtigungs-E-Mails enthalten die Ergebnisse automatischer Analysen.
 
 
 
