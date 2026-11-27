@@ -7,7 +7,7 @@ summary: Bevor Sie einen Supportfall beim technischen Support von NetApp eröffn
 = Registrieren Sie sich für Support für Workload Factory für EDA
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -55,7 +55,7 @@ Durch Auswahl dieser Option wird die NetApp Console in einem neuen Browser-Tab g
 Auf der Seite *Ressourcen* sollte angezeigt werden, dass Ihr Konto für den Support registriert ist.
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["Ein Screenshot, der eine Kontoseriennummer, ein grünes Kontrollkästchen und den Text „Für Support registriert“ zeigt."]
+image:screenshot-support-registration.png["Ein Screenshot, der eine Kontoseriennummer, ein grünes Kontrollkästchen und den Text „Für Support registriert“ zeigt."]
 
 +
 Beachten Sie, dass andere NetApp Console Benutzer diesen Support-Registrierungsstatus nicht sehen, wenn sie kein NetApp Support Site-Konto mit ihrem NetApp Console -Login verknüpft haben. Das bedeutet jedoch nicht, dass Ihr NetApp -Konto nicht für den Support registriert ist. Sobald mindestens ein Benutzer dieses Kontos diese Schritte befolgt hat, ist Ihr Konto registriert.
@@ -93,7 +93,7 @@ Durch Auswahl dieser Option wird die NetApp Console in einem neuen Browser-Tab g
 
 . Suchen Sie Ihre Konto-ID-Seriennummer auf der Seite „Supportressourcen“.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist."]
+image:screenshot-serial-number.png["Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist."]
 
 . Navigieren Sie zu https://register.netapp.com["Support-Registrierungssite von NetApp"^] und wählen Sie *Ich bin kein registrierter NetApp Kunde*.
 . Füllen Sie die Pflichtfelder (mit roten Sternchen gekennzeichnet) aus.

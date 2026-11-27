@@ -7,7 +7,7 @@ summary: 'NetApp bietet Support für Workload Factory und seine Cloud-Dienste au
 = Holen Sie sich Hilfe zur Workload Factory für EDA
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Anhänge sind auf 25 MB pro Datei begrenzt. Die folgenden Dateierweiterungen wer
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["Ein Screenshot des Formulars „Fall erstellen“, mit dem Sie einen Fall beim NetApp Support erstellen können."]
+image:screenshot-create-case.png["Ein Screenshot des Formulars „Fall erstellen“, mit dem Sie einen Fall beim NetApp Support erstellen können."]
 
 
 
@@ -141,19 +141,19 @@ Auf der Seite *Fallmanagement* werden offene Fälle angezeigt, die mit dem NSS-K
 ** Wählen Sie unter *Fälle der Organisation* die Option *Anzeigen* aus, um alle mit Ihrem Unternehmen verknüpften Fälle anzuzeigen.
 ** Ändern Sie den Datumsbereich, indem Sie einen genauen Datumsbereich oder einen anderen Zeitrahmen auswählen.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["Ein Screenshot der Option über der Tabelle auf der Fallverwaltungsseite, mit der Sie einen genauen Datumsbereich oder die letzten 7 Tage, 30 Tage oder 3 Monate auswählen können."]
+image:screenshot-case-management-date-range.png["Ein Screenshot der Option über der Tabelle auf der Fallverwaltungsseite, mit der Sie einen genauen Datumsbereich oder die letzten 7 Tage, 30 Tage oder 3 Monate auswählen können."]
 
 ** Filtern Sie den Inhalt der Spalten.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["Ein Screenshot der Filteroption in der Spalte „Status“, mit der Sie Fälle herausfiltern können, die einem bestimmten Status wie „Aktiv“ oder „Geschlossen“ entsprechen."]
+image:screenshot-case-management-filter.png["Ein Screenshot der Filteroption in der Spalte „Status“, mit der Sie Fälle herausfiltern können, die einem bestimmten Status wie „Aktiv“ oder „Geschlossen“ entsprechen."]
 
-** Ändern Sie die in der Tabelle angezeigten Spalten, indem Sieimage:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["Das Plus-Symbol, das in der Tabelle angezeigt wird"] und wählen Sie dann die Spalten aus, die Sie anzeigen möchten.
+** Ändern Sie die in der Tabelle angezeigten Spalten, indem Sie image:icon-table-columns.png["Das Plus-Symbol, das in der Tabelle angezeigt wird"] auswählen und dann die Spalten wählen, die Sie anzeigen möchten.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["Ein Screenshot, der die Spalten zeigt, die Sie in der Tabelle anzeigen können."]
+image:screenshot-case-management-columns.png["Ein Screenshot, der die Spalten zeigt, die Sie in der Tabelle anzeigen können."]
 
 
 
-. Verwalten Sie einen vorhandenen Fall, indem Sieimage:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["Ein Symbol mit drei Punkten, das in der letzten Spalte der Tabelle erscheint"] und wählen Sie eine der verfügbaren Optionen aus:
+. Verwalten Sie einen bestehenden Fall, indem Sie image:icon-table-action.png["Ein Symbol mit drei Punkten, das in der letzten Spalte der Tabelle erscheint"]eine der verfügbaren Optionen auswählen:
 +
 ** *Fall anzeigen*: Alle Details zu einem bestimmten Fall anzeigen.
 ** *Fallnotizen aktualisieren*: Geben Sie zusätzliche Details zu Ihrem Problem an oder wählen Sie *Dateien hochladen*, um bis zu fünf Dateien anzuhängen.
@@ -164,6 +164,6 @@ Anhänge sind auf 25 MB pro Datei begrenzt. Die folgenden Dateierweiterungen wer
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["Ein Screenshot, der die Aktionen zeigt, die Sie ausführen können, nachdem Sie das Menü in der letzten Spalte der Tabelle ausgewählt haben."]
+image:screenshot-case-management-actions.png["Ein Screenshot, der die Aktionen zeigt, die Sie ausführen können, nachdem Sie das Menü in der letzten Spalte der Tabelle ausgewählt haben."]
 
 
